@@ -1,1 +1,1 @@
-Welcome to the nautilus_trader wiki!
+Welcome to the **NautilusTrader** wiki!
